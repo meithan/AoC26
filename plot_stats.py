@@ -36,7 +36,7 @@ plt.ylim(0, 100)
 ax.set_axisbelow(True)
 ax.yaxis.set_major_formatter('{x:.0f}%')
 ax.set_xticks(xs)
-plt.title("AoC 2025 Part 2 difficulty (% that got both stars)")
+plt.title("AoC 2026 Part 2 difficulty (% that got both stars)")
 
 plt.tight_layout()
 
