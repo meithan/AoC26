@@ -1,4 +1,4 @@
-# Day 04: 
+# Day 04: Perilous Pier
 
 from itertools import product
 import sys
