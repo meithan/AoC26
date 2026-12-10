@@ -17,7 +17,7 @@ problems = list(reversed(problems))
 pct_both = [100*a/(a+b) if a+b != 0 else None for a,b in problems]
 pct_both = [x for x in pct_both if x is not None]
 
-colors = [(0.0, 'red'), (0.5, 'red'), (0.75, 'yellow'), (1.0, 'green')]
+colors = [(0.0, 'red'), (0.25, 'red'), (0.75, 'yellow'), (1.0, 'green')]
 cmap = mcolors.LinearSegmentedColormap.from_list("Custom", colors)
 # cmap = cm.viridis
 norm = Normalize(0, 100)
